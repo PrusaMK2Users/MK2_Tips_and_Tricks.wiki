@@ -1,1 +1,0 @@
-Documents and images that aid in assembly.
