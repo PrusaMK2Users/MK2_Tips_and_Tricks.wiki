@@ -35,6 +35,10 @@ Addded XT-60 connectors to be able to disconnect the PSU
 
 Mounted the PSU and Octoprint Pi on the backside
 
+![](http://i.imgur.com/Zhf7taL.jpg)
+
+[Prusa I3 MK2 low profile heatbed cable cover](http://www.thingiverse.com/thing:1787289)
+
 
 
 ## Filaments
