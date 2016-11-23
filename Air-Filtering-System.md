@@ -5,6 +5,7 @@ As Filter i use a Carbon and a HEPA-Filter.
 As an enclosure i use 2 Lack-Tables with Acrylic-Sides.
 
 I missed to take a Photo from the Filter Holder, but have the STL File.
+// Update: Found the Thingiverse Page http://www.thingiverse.com/thing:1740538/#files  // bottom_fan.stl
 http://www.ist-nutzlos.de/air_vent/bottom_fan.stl
 
 I made a hole in the Top of the Table and inserted the Filter-Holder.
