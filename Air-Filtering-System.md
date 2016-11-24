@@ -2,6 +2,11 @@ SkyDrivers Air Filtering System
 
 I use a simple Air Filtering System to Print ABS.
 As Filter i use a Carbon and a HEPA-Filter.
+
+HEPA-Filter example: http://www.ebay.de/itm/original-vhbw-HEPA-Filter-Set-fur-Dyson-DC05-DC08-DC14-DC15-Vor-Nachmotor-/142111132667?hash=item21167bcbfb:g:Ku4AAOSwIgNXsVSw
+
+Carbon-Filter example: http://www.ebay.de/itm/361645347332?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
+
 As an enclosure i use 2 Lack-Tables with Acrylic-Sides.
 
 I missed to take a Photo from the Filter Holder, but have the STL File.
