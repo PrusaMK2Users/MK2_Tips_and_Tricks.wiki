@@ -20,3 +20,12 @@ http://help.autodesk.com/view/NINVFUS/JPN/
   
 # 123D Tutorials
 https://www2.warwick.ac.uk/fac/sci/wmg/about/outreach/3d_design_printing/cad_tutorials/
+  
+## Other Links  
+https://formlabs.com/blog/designing-snap-fit-enclosures/  
+https://formlabs.com/blog/how-to-create-models-larger-than-your-3d-printers-build-volume/  
+https://pinshape.com/blog/design-for-3d-printing-easy-snap-fit-parts/  
+http://machinedesign.com/fasteners/fundamentals-annular-snap-fit-joints  
+https://www.stratasysdirect.com/resources/injection-molding/  
+http://www.javelin-tech.com/3d-printer/coring-3d-printed-parts/  
+https://www.youtube.com/watch?v=IyvFpuFeDYc  
