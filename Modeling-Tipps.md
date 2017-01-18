@@ -29,3 +29,5 @@ http://machinedesign.com/fasteners/fundamentals-annular-snap-fit-joints
 https://www.stratasysdirect.com/resources/injection-molding/  
 http://www.javelin-tech.com/3d-printer/coring-3d-printed-parts/  
 https://www.youtube.com/watch?v=IyvFpuFeDYc  
+http://support.ponoko.com/hc/en-us/articles/220290728-How-to-design-3D-printed-pin-hinges-No-assembly-required  
+  
