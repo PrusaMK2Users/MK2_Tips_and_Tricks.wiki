@@ -78,3 +78,19 @@ FTFE tube between the top and bottom cabinet
 ![](http://i.imgur.com/nJTsLEz.jpg)
 
 ![](http://i.imgur.com/fFsmxQk.jpg)
+
+
+
+
+## Other Builds
+
+Paulo Oliveira
+
+![](http://i.imgur.com/0udSvNA.jpg)
+
+![](http://i.imgur.com/u5Z5xDO.jpg)
+
+![](http://i.imgur.com/WFifc7v.jpg)
+
+![](http://i.imgur.com/Ce6XQMC.jpg)
+
