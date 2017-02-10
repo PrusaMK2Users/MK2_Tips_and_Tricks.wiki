@@ -56,6 +56,10 @@ camera_usb_options="-r 1280x720 -f 15"
 # UVC Webcam, 1080p at 25fps with 95 JPEG quality
 camera_usb_options="-r 1920x1080 -f 25"
 ```
+```
+# Logitech C270 camera known working settings
+camera_usb_options="-r 1280x720 -f 30"
+```
 
 ## Editing Camera Configuration
 
