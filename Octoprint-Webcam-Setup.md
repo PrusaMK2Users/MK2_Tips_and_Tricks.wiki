@@ -12,27 +12,31 @@ For a complete list of modes offered by the Raspberry Pi camera models refer to 
 # Raspberry Pi Camera V2, half resolution, video mode, full field of view (4:3 aspect) at 10fps
 # Notes: Good compromise between resolution and framerate, recommended for V2
 camera_raspi_options="-x 1640 -y 1232 -fps 10 -quality 95"
-
+```
+```
 # Raspberry Pi Camera V1, half resolution, video mode, full field of view (4:3 aspect) at 10fps
 # Notes: Good compromise between resolution and framerate, recommended for V2
 camera_raspi_options="-x 1296 -y 972 -fps 10 -quality 95"
-
+```
+```
 # Raspberry Pi Camera V2, maximum resolution, stills mode, full field of view (4:3 aspect) at 15fps
 # Notes: Very slow for streaming, large images. Less image processing, generally looks worse
 camera_raspi_options="-x 3280 -y 2464 -fps 15 -usestills -quality 95"
-
+```
+```
 # Raspberry Pi Camera V1, maximum resolution, full field of view (4:3 aspect) at 15fps
 # Notes: Not tested, may require stills mode
 camera_raspi_options="-x 2592 -y 1944 -fps 15 -quality 95"
-
+```
+```
 # Raspberry Pi Camera V1/V2, 1080P, partial field of view (16:9 aspect) at 30fps
 # Notes: Using 16:9 aspect crops your field of view so you will see less
 camera_raspi_options="-x 1920 -y 1080 -fps 30 -quality 95"
-
+```
+```
 # Raspberry Pi Camera v2, 720P, partial field of view (16:9 aspect) at 30fps
 # Notes: Using 16:9 aspect crops your field of view so you will see less
 camera_raspi_options="-x 1280 -y 720 -fps 30 -quality 95"
-
 ```
 
 ### UVC Cameras (Most USB Webcams)
@@ -43,10 +47,12 @@ There is a wide range of USB webcams (unlike the Raspberry Pi Camera for which t
 # UVC Webcam, default resolution and frame rate
 # Notes: this is the default, your camera can almost certainly do better
 camera_usb_options="-r 640x480 -f 10"
-
+```
+```
 # UVC Webcam, 720P at 15fps
 camera_usb_options="-r 1280x720 -f 15"
-
+```
+```
 # UVC Webcam, 1080p at 25fps with 95 JPEG quality
 camera_usb_options="-r 1920x1080 -f 25"
 ```
