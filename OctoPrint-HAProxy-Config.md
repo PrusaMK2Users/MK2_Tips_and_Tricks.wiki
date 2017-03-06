@@ -1,0 +1,17 @@
+HAProxy (https://haproxy.org) is a lightweight load balancer that is included in the default OctoPi distribution of OctoPrint.  Slack user @cova has created an HAProxy configuration file that improves security in the following ways:
+* Allowing non-HTTPS access only on the internal network
+* Requiring HTTPS secure connections for Internet-based connections
+* Separating inbound external connections for stream-viewing only and full OctoPrint control
+* Requiring an extra level of authentication for Internet access for OctoPrint control
+
+To install this copy, follow the steps below:
+
+1. Download the attached file
+2. Edit the last line of the file and replace [user] with your desired user name and [password] with your desired password
+3. Copy the existing /etc/haproxy/haproxy.cfg to /etc/haproxy/haproxy.old
+3. Save the newly edited file to /etc/haproxy/haproxy.cfg
+4. Restart the OctoPrint and haproxy services or restart the Raspberry Pi
+
+Note that for Internet access, your Internet firewall will need to be configured for port forwarding to the OctoPrint Raspberry Pi.  Port forwarding to the stream should forward to port 9080.  Port forwarding for full OctoPrint access should forward to port 443.
+
+Happy Secure OctoPrinting!
