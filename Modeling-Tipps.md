@@ -1,6 +1,6 @@
 Here you find some Links to Tutorials, learning Videos for some Modeling-Software   
    
-Modeling Software Tipps  
+Modeling Software Tips  
   
 # Fusion Playlist:  
 https://www.youtube.com/playlist?list=PLmA_xUT-8UlJHEjhbzUowAKzlgq_cV5Z7  
