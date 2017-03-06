@@ -1,6 +1,5 @@
 HAProxy (https://haproxy.org) is a lightweight load balancer that is included in the default OctoPi distribution of OctoPrint.  Slack user @cova has created an HAProxy configuration file that improves security in the following ways:
-* Allowing non-HTTPS access only on the internal network
-* Requiring HTTPS secure connections for Internet-based connections
+
 * Separating inbound external connections for stream-viewing only and full OctoPrint control
 * Requiring an extra level of authentication for Internet access for OctoPrint control
 
