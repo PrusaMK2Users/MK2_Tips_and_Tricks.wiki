@@ -1,4 +1,4 @@
-This is a quick guide to answer some common questions on setting up webcams with Octoprint, particularly on the Octopi image for Raspberry Pi. For now it is assumed that users who setup Octoprint on another Linux distribution or hardware have enough experience to resolve most of the questions described here. This guide will be updated in the future to more broadly cover both Octopi and Octoprint on other platforms.
+This is a quick guide to answer some common questions on setting up webcams with OctoPrint, particularly on the Octopi image for Raspberry Pi. For now it is assumed that users who setup Octoprint on another Linux distribution or hardware have enough experience to resolve most of the questions described here. This guide will be updated in the future to more broadly cover both Octopi and Octoprint on other platforms.
 
 ## TL;DR
 
