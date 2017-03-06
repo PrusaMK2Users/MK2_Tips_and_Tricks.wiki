@@ -10,8 +10,6 @@ Before exposing your OctoPi configuration to the Internet, you should update the
 1. run ```sudo apt-get update```
 2. run ```sudo apt-get dist-upgrade```
 
-Some 
-
 To install this copy, follow the steps below:
 
 1. Download the attached file [Enhanced HAProxy Config](https://github.com/PrusaMK2Users/MK2_Tips_and_Tricks/blob/master/Enhanced-haproxy.cfg)
