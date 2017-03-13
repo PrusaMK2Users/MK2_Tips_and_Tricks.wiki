@@ -7,7 +7,7 @@ Here are instructions for annealing Raptor PLA.
 
 
 1. Place piece on glass or ceramic or stone 
-2. Place a ceramic tile (or glass) over the piece to help prevent warping
+2. Place a ceramic tile (or glass) over the piece to help prevent warping (if piece is flat on top)
 3. Place item in a cold oven
 4. Heat oven to 212F/100C
 5. Set timer for 15 minutes
