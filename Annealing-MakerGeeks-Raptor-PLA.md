@@ -1,0 +1,22 @@
+
+# Annealing MakerGeeks Raptor PLA
+
+MakerGeeks Raptor PLA is an "enhanced" PLA that, when annealed (baked in an oven) is both stronger than regular PLA, less brittle, and more heat resistant that ABS.
+
+http://www.makergeeks.com/rasepla.html
+
+Here are instructions for annealing Raptor PLA.
+
+
+1. Place piece on glass or ceramic or stone 
+2. Place a ceramic tile (or glass) over the piece to help prevent warping
+3. Place item in a cold oven
+4. Heat oven to 212F/100C
+5. Set timer for 15 minutes
+6. After 15 minutes, turn oven off - leave oven closed, leave piece in oven
+7. Set timer for 45 minutes
+8. Remove ceramic or glass tile from the top of piece
+9. Remove piece from oven (it should be pretty cool but not cold)
+10. Item is still somewhat soft, so don’t drop it
+11. Let item cool completely (maybe another 30 minutes)
+12. Item is ready for use!
