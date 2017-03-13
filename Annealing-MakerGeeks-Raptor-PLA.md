@@ -1,6 +1,4 @@
 
-# Annealing MakerGeeks Raptor PLA
-
 MakerGeeks Raptor PLA is an "enhanced" PLA that, when annealed (baked in an oven) is both stronger than regular PLA, less brittle, and more heat resistant that ABS.
 
 http://www.makergeeks.com/rasepla.html
