@@ -1,6 +1,6 @@
 If you have some Tipps for post processing the prints, we would like to read about it.  
   
-# Finishing Tipps
+# Finishing Tips
 
 ## gencab (Gen Cab) method  
 Starting with a rough grain of Sandpaper to even out the Surface.  
