@@ -18,6 +18,6 @@ To install this copy, follow the steps below:
 3. Save the newly edited file to /etc/haproxy/haproxy.cfg
 4. Restart the OctoPrint and haproxy services or restart the Raspberry Pi
 
-Note that for Internet access, your Internet firewall will need to be configured for port forwarding to the OctoPrint Raspberry Pi.  Port forwarding to the stream should forward to port 9080.  Port forwarding for full OctoPrint access should forward to port 443.
+Note that for Internet access, your Internet firewall will need to be configured for port forwarding to the OctoPrint Raspberry Pi. Port forward only TCP port 443 for secure remote OctoPrint access.  You may additionally port-forward TCP 9080 if you would like to enable anonymous remote webcam viewing
 
 Happy Secure OctoPrinting!
