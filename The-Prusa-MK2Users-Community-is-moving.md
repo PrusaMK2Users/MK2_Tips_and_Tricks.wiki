@@ -14,6 +14,12 @@ Here's our timeline:
 
 25 April 2017 - Mattermost up and running - early users welcome to try it out!  Slack accounts that existed as of 4 April 2017 were migrated to Mattermost, but you will need to follow the password re-set process to get a new password.  Accounts added after that date will need to be recreated.  The new URL is https://3dprinting.community/login 
 
+### IMPORTANT
+    Some of the accounts moved to Mattermost came over without a proper email address.  If you request a password 
+    reset, and don't receive an email in 10 minutes, please let us know in #General, along with your email
+    address, and we'll update it on the Mattermost side.  Also, you can just abandon your other account and
+    create a new one.
+
 26 April 2017 - All Prusa3D Hangout Slack channels OTHER than General will be closed to the public.  We'll start posting regular messages redirecting Slack users to  MatterMost.  We'll keep the Slack site running for approximately two weeks.
 
 9 May 2017 - The Prusa3D Slack site will be shutdown.  We will re-direct folks to 3DPrinting.community MatterMost site as best we can.
