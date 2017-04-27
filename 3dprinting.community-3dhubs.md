@@ -25,3 +25,18 @@
 ### patrik - [Brainglow's Hub](https://www.3dhubs.com/service/brainglow)
 
 ***
+
+<a href="https://www.3dhubs.com/service/flux"><img src="https://www.3dhubs.com/s3fs-public/flux%20zoomed%20out.png" width="200"></a><br>
+### unkle_rukus - [Flux Design's Hub](https://www.3dhubs.com/service/flux)
+
+***
+
+<a href="https://www.3dhubs.com/service/204838"><img src="https://www.3dhubs.com/s3fs-public/printing-in-progress_0.jpg" width="200"></a><br>
+### cornbinderkid - [DK'S Workshop's Hub](https://www.3dhubs.com/service/204838)
+
+***
+
+<a href="https://www.3dhubs.com/service/flotronics"><img src="https://www.3dhubs.com/s3fs-public/logo%20langwerpig.jpg" width="200"></a><br>
+### flotronics - [Flo'tronics's Hub](https://www.3dhubs.com/service/flotronics)
+
+***
