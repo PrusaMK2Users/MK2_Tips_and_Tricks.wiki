@@ -32,7 +32,7 @@
 ***
 
 <a href="https://www.3dhubs.com/service/204838"><img src="https://www.3dhubs.com/s3fs-public/printing-in-progress_0.jpg" width="200"></a><br>
-### cornbinderkid - [DK'S Workshop's Hub](https://www.3dhubs.com/service/204838)
+### cornbinderkid - [Cornbinderkid Design's Hub](https://www.3dhubs.com/service/219220)
 
 ***
 
