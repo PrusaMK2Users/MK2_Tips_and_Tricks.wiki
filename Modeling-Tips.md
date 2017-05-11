@@ -22,6 +22,7 @@ http://help.autodesk.com/view/NINVFUS/JPN/
 https://www2.warwick.ac.uk/fac/sci/wmg/about/outreach/3d_design_printing/cad_tutorials/
   
 ## Other Links  
+http://www.core77.com/posts/65318/How-to-Design-Snap-Fit-Components  (PDFs available in Further Reading)
 https://formlabs.com/blog/designing-snap-fit-enclosures/  
 https://formlabs.com/blog/how-to-create-models-larger-than-your-3d-printers-build-volume/  
 https://pinshape.com/blog/design-for-3d-printing-easy-snap-fit-parts/  
