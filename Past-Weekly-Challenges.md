@@ -12,4 +12,5 @@ https://3dprinting.community/login
 07. Voronoi Easter Bunny http://www.thingiverse.com/thing:2092782 (Calendar week 16)
 08. Wrench http://www.thingiverse.com/thing:139268 (Calendar week 17)  
 09. Suprise Egg#1 Tiny Haul Truck https://www.myminifactory.com/object/surprise-egg-1-tiny-haul-truck-34247 (Calendar Week 18)  
-10. Battlefleet Star Wars vs. Star Trek https://www.myminifactory.com/object/battlefleet-star-wars-vs-star-trek-33840 (Calendar Week 19) optional Expansion https://www.myminifactory.com/object/battlestar-galactica-expansion-pack-for-battlefleet-game-33842
+10. Battlefleet Star Wars vs. Star Trek https://www.myminifactory.com/object/battlefleet-star-wars-vs-star-trek-33840 (Calendar Week 19-20) optional Expansion https://www.myminifactory.com/object/battlestar-galactica-expansion-pack-for-battlefleet-game-33842  
+11. Snakez https://www.thingiverse.com/thing:1709106 (Calendar Week 22)
