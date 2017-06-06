@@ -14,3 +14,4 @@ https://3dprinting.community/login
 09. Suprise Egg#1 Tiny Haul Truck https://www.myminifactory.com/object/surprise-egg-1-tiny-haul-truck-34247 (Calendar Week 18)  
 10. Battlefleet Star Wars vs. Star Trek https://www.myminifactory.com/object/battlefleet-star-wars-vs-star-trek-33840 (Calendar Week 19-20) optional Expansion https://www.myminifactory.com/object/battlestar-galactica-expansion-pack-for-battlefleet-game-33842  
 11. Snakez https://www.thingiverse.com/thing:1709106 (Calendar Week 22)
+12 Flying Glider Hangable Cards https://www.thingiverse.com/thing:1978880 (Calendar Week 23)
