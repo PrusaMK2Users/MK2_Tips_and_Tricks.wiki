@@ -41,12 +41,12 @@
 
 ***
 
-<a href="https://www.3dhubs.com/service/238345"><img src="https://www.3dhubs.com/s3fs-public/3dhub_10.png" width="200"></a><br>
+<a href="https://www.3dhubs.com/service/238345"><img src="https://www.3dhubs.com/s3fs-public/3dhub_10.png" width="200" /></a><br>
 ### skydriver - [rmb's Hub](https://www.3dhubs.com/service/238345)
 
 ***
 
-<a href="https://www.3dhubs.com/service/228442"><img src="https://www.3dhubs.com/s3fs-public/banner_99.jpg" width=200"></a><br />
+<a href="https://www.3dhubs.com/service/228442"><img src="https://www.3dhubs.com/s3fs-public/banner_99.jpg" width=200" /></a><br />
 ### stevekuiper - [StraitJacket's Hub](https://www.3dhubs.com/service/228442)
 
 ***
