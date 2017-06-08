@@ -59,3 +59,8 @@
 ### stevekuiper - [StraitJacket's Hub](https://www.3dhubs.com/service/228442)
 
 ***
+<a href="https://www.3dhubs.com/service/246347">![](https://www.3dhubs.com/s3fs-public/20160510_162359_0.jpg)
+</a><br />
+### ballzyk0umpa - [Gears & Beer's 3D Printing service in fresh meadows](https://www.3dhubs.com/service/246347)
+
+***
