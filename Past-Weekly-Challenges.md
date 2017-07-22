@@ -20,5 +20,6 @@ https://3dprinting.community/login
 14. Snap Together Pliers https://www.thingiverse.com/thing:2388656 (Calendar Week 25)  
 15. Business Card Cases https://www.thingiverse.com/thing:1348371 (Calendar Week 26)    
 16. Hand-Screw Clamp https://pinshape.com/items/36813-3d-printed-hand-screw-clamp (Calendar Week 27)   
+16. Customizable Easy Gyro https://www.thingiverse.com/thing:802145 (Calendar Week 28)   
 
 
