@@ -13,7 +13,7 @@ Here are instructions for annealing Raptor PLA.
 5. Set timer for 15 minutes
 6. After 15 minutes, turn oven off - leave oven closed, leave piece in oven
 7. Set timer for 45 minutes
-8. Remove ceramic or glass tile from the top of piece
+8. After 45 minutes, remove ceramic or glass tile from the top of piece
 9. Remove piece from oven (it should be pretty cool but not cold)
 10. Item is still somewhat soft, so don’t drop it
 11. Let item cool completely (maybe another 30 minutes)
