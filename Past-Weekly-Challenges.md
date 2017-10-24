@@ -22,6 +22,13 @@ https://3dprinting.community/login
 16. Hand-Screw Clamp https://pinshape.com/items/36813-3d-printed-hand-screw-clamp (Calendar Week 27)   
 16. Customizable Easy Gyro https://www.thingiverse.com/thing:802145 (Calendar Week 28)   
 17. Dumpster https://www.thingiverse.com/thing:950602 (Calendar Week 29)   
-
+18. Mini Monster Truck with Suspension https://www.thingiverse.com/thing:1557428 (Calendar Week 33)   
+19. Glider Rubber Band powered https://www.thingiverse.com/thing:2474925 (Calendar Week 34)   
+20. Dual Mode Windup Car https://www.thingiverse.com/thing:2054125 (Calendar Week 35)   
+21. Pull String Helicopter https://www.thingiverse.com/thing:51489 (Calendar Week 36)
+22. Parametric Garage Box https://www.thingiverse.com/thing:2431211 (Calendar Week 39)   
+23. Logitech C270 Webcam Mount for Original Prusa i3 MK2/S https://www.thingiverse.com/thing:1864725 (Calendar Week 40)   
+24. Shane from Prusa https://www.thingiverse.com/thing:2574882 (Calendar Week 41)   
+25. Glow in the Dark , poseable Skeleton https://www.thingiverse.com/thing:2591724 (Calendar Week 42)   
 
 
