@@ -10,4 +10,12 @@ For Octoprint users, one of the best features of Slic3r Prusa Edition is the abi
 
 5. If you have the above steps completed properly, you can now save your file in S3D using the normal Prepare To Print>Save Toolpaths to Disk routine.  This is where you save the gcode to your dummy folder. If your API Key and IP address are correct, the file should also show up in Octoprint within a few seconds!
 
+6. If you feel like tinkering with some settings, you can change `-F "select=false"` to `-F "select=true"`.  This will upload the file to Octoprint and automatically load the file. You can also change `-F "print=false"` to `-F "print=true"`. This will automatically begin printing the file once it is received by Octoprint. 
+
 If you need any help or have any questions, you can find me on the 3D Printing Mattermost Community at https://3dprinting.community .  Post a message in the ~software channel or message me directly @unkle_rukus
+
+
+
+
+
+Attribution: some of the above information was originally published by Github user brnl on the foosel/ocotprint Github Wiki page. 
