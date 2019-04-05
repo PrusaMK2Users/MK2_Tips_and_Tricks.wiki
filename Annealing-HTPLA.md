@@ -1,13 +1,10 @@
 
-MakerGeeks Raptor PLA is an "enhanced" PLA that, when annealed (baked in an oven) is both stronger than regular PLA, less brittle, and more heat resistant that ABS.
+HTPLA is an "enhanced" PLA that, when annealed (baked in an oven) is both stronger than regular PLA, less brittle, and more heat resistant that ABS.  The initial tests were done with MakerGeeks Raptor PLA.
 
-http://www.makergeeks.com/rasepla.html
+Here are my instructions for annealing HTPLA.
 
-Here are instructions for annealing Raptor PLA.
-
-
-1. Place piece on glass or ceramic or stone 
-2. Place a ceramic tile (or glass) over the piece to help prevent warping (if piece is flat on top)
+1. Place printed piece on glass or ceramic or stone 
+2. Place an additional ceramic tile (or glass) over the piece to help prevent warping (if piece is flat on top)
 3. Place item in a cold oven
 4. Heat oven to 212F/100C
 5. Set timer for 15 minutes
